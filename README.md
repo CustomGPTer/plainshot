@@ -12,6 +12,25 @@
 
 Plainshot removes where you were, the date and time and which phone you have from each photo as you take it. Tap Shoot, use the phone's own camera, and each shot is cleaned a few seconds later.
 
+### Cleaning
+
+- **Cleans as you shoot:** Each photo is cleaned a few seconds after you take it and moved to its own album. The original is deleted, so the only copy is the clean one.
+- **Everything off unless you say:** Location, date and time, phone model, camera settings, thumbnail, Samsung's extras and the motion clip all go. Each has its own switch.
+- **The picture is never re-made:** The information is taken out and the picture is copied across byte for byte. No quality is lost.
+- **Always on:** A switch that cleans every photo the phone takes, however the camera was opened.
+
+### Checking
+
+- **A gallery with a Safe pill:** Every photo on the phone, with a Safe pill on the ones that hold nothing beyond what your settings allow.
+- **What is in this file:** Open any photo and see, in plain words, what it carries: the place, the time, the phone.
+- **Names that say nothing:** Plainshot_0001, Plainshot_0002, instead of the date and time.
+
+### Sharing
+
+- **Make safe:** Select any photos on the phone and tap the shield. A clean copy goes into the Plainshot album.
+- **Share safe:** In your phone's share menu from any app. A cleaned copy is what gets sent.
+- **Photos and videos:** JPEG, HEIC, PNG and WebP photos, and MP4 and MOV videos.
+
 ## Download the Plainshot APK
 
 - **Official download:** [torusapps.com/plainshot](https://torusapps.com/plainshot/), with the app's screens, release notes and privacy X-ray.
