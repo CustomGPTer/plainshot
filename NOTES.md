@@ -1,7 +1,10 @@
-Plainshot 1.0.1 joins TorusApps.com.
+Plainshot 1.0.2
 
-- About adds Check for updates and Website (both open torusapps.com/plainshot/, as Plainshot has no internet), More apps (torusapps.com), the privacy policy and hello@torusapps.com.
-- About shows Developed by Jonathan Jackson.
-- New opening: Android 12+ splash in Plainshot's colours, then a 2-second animated opening screen.
+- Two photos with the same name are both kept in the album.
+- GPS time and date are removed unless you keep both location and date, and hidden previews and video track names are cleaned too.
+- The bin records where a file came from before moving it, and a failed move leaves the original in place.
+- Cleaned files are opened and checked before they replace an original.
+- Turning off motion clips now covers Samsung motion photos.
+- The gallery and tile show whether monitoring is really running, with a retry if it has stopped.
 
 Installs over the earlier version and keeps everything.
